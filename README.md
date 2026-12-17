@@ -42,7 +42,7 @@ The notch sits at the top of the screen doing nothing. Ledge hangs a small playe
 ## Accessibility
 
 **VoiceOver**
-- The closed bar reads as one button: "Ledge, Raindrops, Metro Boomin, playing". Press it (VO-Space) to open the player.
+- The closed bar reads as one button: "Ledge, Marea (we’ve lost dancing), Fred again.., playing". Press it (VO-Space) to open the player.
 - The player stays open while you move through it, until you press Escape or use the Close player action.
 - In the player: Open Spotify, the song, Playback position as a slider (VO-arrows skip 10 seconds), and Previous track, Play or Pause, Next track.
 - In the menu, the song row has Play or Pause, Next track and Previous track as actions (VO-Command-Space), so you can control playback from the menu bar.
