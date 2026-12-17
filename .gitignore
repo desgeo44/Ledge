@@ -1,0 +1,26 @@
+# Build output
+.build/
+
+# The local signing certificate and its private key (made by build.sh, one per machine)
+.signing/
+
+# Claude Code's and other agents' project tooling (skills installed with `npx skills`)
+.claude/
+.agents/
+skills-lock.json
+
+# Design history: icon concepts and before/after screenshots, kept locally
+design-history/
+
+# The promo video project (Remotion), kept locally
+promo/
+
+# Colour-fit data that names songs and local cache files (see tools/colour-fit/README.md)
+tools/colour-fit/*_tracks.txt
+tools/colour-fit/*_match.txt
+tools/colour-fit/matches*.txt
+
+# Icon previews written by Icon/make-icon.swift
+Icon/*-preview.png
+
+.DS_Store
